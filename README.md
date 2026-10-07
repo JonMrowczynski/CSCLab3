@@ -24,12 +24,11 @@ There are two files you will use:
 
 ## Part 1: Review `BubbleSorting.java`
 
-This simple class already contains a bubble sort implementation for you. It is implemented with Java's
+This simple file already contains a bubble sort implementation for you. It is implemented with Java's
 [Stream](https://www.bing.com/search?q=java+21+Stream&cvid=f06d46ba989e4d8a900d64c0a66e24f8&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOTIGCAEQABhAMgYIAhAAGEAyBggDEAAYQDIGCAQQABhAMgYIBRAAGEAyBggGEAAYQDIGCAcQABhAMgYICBAAGEDSAQgyMTM2ajBqNKgCCLACAQ&FORM=ANAB01&PC=U531)
 API - Java's implementation of a functional/declarative programming paradigm.
 All `Stream` functionalities can be done using other methods we already know, albeit in a more verbose and cumbersome
-manner.
-While you won't need to modify this function in any way, can you understand how the `bubbleSort` function works with
+manner. While you won't need to modify this function in any way, can you understand how the `bubbleSort` function works with
 these `Stream`s?
 
 You will focus on the `main` method, which is at the top of the file.
